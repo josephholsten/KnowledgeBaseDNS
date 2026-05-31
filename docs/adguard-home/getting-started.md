@@ -37,12 +37,15 @@ Some other unofficial options include:
 
 - [Cloudron app][cloudron] maintained by [@gramakri](https://github.com/gramakri).
 
+- [FreeBSD  Daemonless image][daemonless] maintained by [@ahze](https://github.com/ahze).
+
 [aghaur]:     https://aur.archlinux.org/packages/adguardhome/
 [arch]:       https://www.archlinux.org/
 [archarm]:    https://archlinuxarm.org/
 [aur]:        https://wiki.archlinux.org/index.php/Arch_User_Repository
 [cloudron]:   https://git.cloudron.io/cloudron/adguard-home-app
 [docker]:     https://hub.docker.com/r/adguard/adguardhome
+[daemonless]: https://daemonless.io/images/adguardhome/
 [has]:        https://github.com/hassio-addons/addon-adguard-home
 [issue 3281]: https://github.com/AdguardTeam/AdGuardHome/issues/3281
 [issue 765]:  https://github.com/AdguardTeam/AdGuardHome/issues/765#issuecomment-752262353
